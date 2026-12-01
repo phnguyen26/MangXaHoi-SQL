@@ -1,5 +1,5 @@
 LƯỢC ĐỒ QUAN HỆ - CSDL CHUDE14
-(PK: khóa chính, FK: khóa ngoại, UQ: duy nhất; mọi cột mã kiểu VARCHAR(36))
+PK: khóa chính, FK: khóa ngoại, UQ: duy nhất;
 
 1. NguoiDung(MaNguoiDung PK, TenDangNhap UQ, Email UQ, MatKhau, NgayTao)
 2. HoSoCaNhan(MaNguoiDung PK FK -> NguoiDung, TieuSu, AnhDaiDien, NgaySinh)
